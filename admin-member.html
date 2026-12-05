@@ -24,7 +24,10 @@
         .order-no-badge { position: absolute; right: 10px; top: 10px; background: #fff; color: #c62828; padding: 4px 12px; border-radius: 10px; font-size: 1.4rem; font-weight: 900; }
         .finished .order-no-badge { background: #eee; color: #888; }
         .item-row { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.2); font-size: 1.15rem; }
+        .order-card.confirmed .item-row { color: #ff1744; font-weight: 500; text-shadow: 0 1px 2px rgba(0,0,0,0.45); }
         .item-row .qty { font-size: 1.85rem; font-weight: 900; line-height: 1; }
+        .order-card.confirmed .item-row .qty { color: #ff1744; text-shadow: 0 1px 2px rgba(0,0,0,0.45); }
+        .finished .item-row .qty { color: inherit; text-shadow: none; }
         .finished .item-row { border-bottom-color: #eee; }
         .note-box { background: #fff59d; color: #333; padding: 8px 10px; border-radius: 10px; margin-top: 10px; font-weight: bold; border-left: 5px solid #f9a825; }
         .btn-action { border: none; padding: 7px 6px; border-radius: 6px; font-weight: bold; cursor: pointer; font-size: 0.82rem; }
